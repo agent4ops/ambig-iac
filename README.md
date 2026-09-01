@@ -137,9 +137,9 @@ datasets/ambig-iac/      # Dataset: 300 tasks (prompt.txt, intent.txt, main.tf, 
 If you find this work useful, please cite:
 
 ```bibtex
-@misc{yang2026ambigiacmultileveldisambiguationinteractive,
-      title={Ambig-IaC: Multi-level Disambiguation for Interactive Cloud Infrastructure-as-Code Synthesis}, 
-      author={Zhenning Yang and Kaden Gruizenga and Tongyuan Miao and Patrick Tser Jern Kon and Hui Guan and Ang Chen},
+@misc{yang2026interactiveclarificationcloudinfrastructureascode,
+      title={Interactive Clarification for Cloud Infrastructure-as-Code Synthesis}, 
+      author={Zhenning Yang and Kaden Gruizenga and Tongyuan Miao and Patrick Tser Jern Kon and Hui Guan and Andrew Barto and Ang Chen},
       year={2026},
       eprint={2604.02382},
       archivePrefix={arXiv},

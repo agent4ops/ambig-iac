@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you find this work useful, please cite it as below."
-title: "Ambig-IaC: Multi-level Disambiguation for Interactive Cloud Infrastructure-as-Code Synthesis"
+title: "Interactive Clarification for Cloud Infrastructure-as-Code Synthesis"
 authors:
   - family-names: Yang
     given-names: Zhenning
@@ -12,6 +12,8 @@ authors:
     given-names: Patrick Tser Jern
   - family-names: Guan
     given-names: Hui
+  - family-names: Barto
+    given-names: Andrew
   - family-names: Chen
     given-names: Ang
 year: 2026
@@ -20,7 +22,7 @@ repository-code: "https://github.com/zyang37/ambig-iac"
 license: MIT
 preferred-citation:
   type: article
-  title: "Ambig-IaC: Multi-level Disambiguation for Interactive Cloud Infrastructure-as-Code Synthesis"
+  title: "Interactive Clarification for Cloud Infrastructure-as-Code Synthesis"
   authors:
     - family-names: Yang
       given-names: Zhenning
@@ -32,6 +34,8 @@ preferred-citation:
       given-names: Patrick Tser Jern
     - family-names: Guan
       given-names: Hui
+    - family-names: Barto
+      given-names: Andrew
     - family-names: Chen
       given-names: Ang
   year: 2026
